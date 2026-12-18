@@ -14524,6 +14524,21 @@
         "supports_reasoning": true,
         "supports_tool_choice": true
     },
+    "jetfern/deepseek-v4.1-flash-1017": {
+        "cache_read_input_token_cost": 6e-09,
+        "input_cost_per_token": 3e-07,
+        "litellm_provider": "jetfern",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 65536,
+        "mode": "chat",
+        "output_cost_per_token": 1.2e-06,
+        "source": "https://www.jetfern.ai/models/deepseek-v4.1-flash",
+        "supports_function_calling": true,
+        "supports_prompt_caching": true,
+        "supports_reasoning": true,
+        "supports_tool_choice": true,
+        "supports_vision": false
+    },
     "azure_ai/deepseek-v4-pro": {
         "successor_model": "azure_ai/deepseek-v4.1-flash-1017",
         "deprecation_date": "2028-02-22",
