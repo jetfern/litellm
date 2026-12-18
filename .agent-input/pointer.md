@@ -1,0 +1,1 @@
+Your brief is in jetfern/jett-starter, branch w3-catalogpr-brief, file briefs/catalogpr/litellm.md (commit ceb0ac6e). Fetch it by URL: git fetch https://github.com/jetfern/jett-starter.git w3-catalogpr-brief && git show FETCH_HEAD:briefs/catalogpr/litellm.md . Read it first and follow it.
